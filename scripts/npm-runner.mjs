@@ -88,4 +88,6 @@ export function resolveNpmRunner(params = {}) {
           : nodeDir,
     },
   };
-}
+}pnpm add -g openclaw
+
+
